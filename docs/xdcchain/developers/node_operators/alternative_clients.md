@@ -13,8 +13,8 @@ Running more than one client implementation lets operators test against a second
 
 - **What it is:** a Rust execution client for XDC and Ethereum, maintained by XDCIndia.
 - **Status:** experimental. For testnet use only. It does not produce blocks on XDC mainnet and is not a supported replacement for XDPoSChain.
-- **Image:** `docker.io/xonesh/xone`
+- **Image:** `docker.io/xonesh/xone@sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6` (linux/amd64 only)
 - **Site and docs:** [xone.sh](https://xone.sh/)
-- **License:** GPL-3.0-or-later. The source repository is not public yet, pending a security audit.
+- **License:** open source under AGPL-3.0-or-later; commercial licences available from xOneSH (hello@xone.sh). Source: https://github.com/xOneSH/xone-rs.
 
 Figures published on the xOne site are the maintainers' own measurements unless they say otherwise. This listing is not an audit or an endorsement.
