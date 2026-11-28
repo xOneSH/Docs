@@ -15,6 +15,6 @@ Running more than one client implementation lets operators test against a second
 - **Status:** experimental. For testnet use only. It does not produce blocks on XDC mainnet and is not a supported replacement for XDPoSChain.
 - **Image:** `docker.io/xonesh/xone`
 - **Site and docs:** [xone.sh](https://xone.sh/)
-- **License:** BUSL-1.1. The source repository is not public yet, pending a security audit.
+- **License:** GPL-3.0-or-later. The source repository is not public yet, pending a security audit.
 
 Figures published on the xOne site are the maintainers' own measurements unless they say otherwise. This listing is not an audit or an endorsement.
