@@ -11,7 +11,7 @@ Running more than one client implementation lets operators test against a second
 
 ## xOne (xOneRS)
 
-- **What it is:** a Rust execution client for XDC and Ethereum, maintained by XDCIndia.
+- **What it is:** a Rust execution client for XDC and Ethereum, maintained by xOneSH.
 - **Status:** experimental. For testnet use only. It does not produce blocks on XDC mainnet and is not a supported replacement for XDPoSChain.
 - **Image:** `docker.io/xonesh/xone@sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6` (linux/amd64 only)
 - **Site and docs:** [xone.sh](https://xone.sh/)
